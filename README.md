@@ -1,5 +1,7 @@
 # [ResPointNet++](https://www.sciencedirect.com/science/article/abs/pii/S0926580521003253) (Automated semantic segmentation of industrial point clouds using ResPointNet++) 
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 Paper link: [Sciencedirect](https://www.sciencedirect.com/science/article/abs/pii/S0926580521003253) or [ResearchGate](https://www.researchgate.net/publication/353826302_Automated_semantic_segmentation_of_industrial_point_clouds_using_ResPointNet)
 
 by Chao Yin, Boyu Wang, [Vincent J.L.Gan](https://scholar.google.com.hk/citations?user=lBQYX9sAAAAJ&hl=zh-TW), [Mingzhu Wang*](https://www.lboro.ac.uk/departments/abce/staff/mingzhu-wang/), [Jack C.P.Cheng*](https://facultyprofiles.hkust.edu.hk/profiles.php?profile=jack-chin-pang-cheng-cejcheng)
@@ -168,7 +170,7 @@ Our codes borrowed a lot from [CloserLook3D](https://github.com/zeliu98/CloserLo
 
 ## License
 
-Our code is released under MIT License (see LICENSE file for details).
+Original work and modifications in this repository are licensed under [MITNC-1.1 (MIT + No Capture)](LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`; source-available, not OSI Open Source). All text and data mining (TDM) rights under EU Directive 2019/790 Art. 4(3) and equivalent laws are reserved against Excluded Parties, while independent non-Excluded users retain ephemeral session rights under Section 2(d). Commits published prior to the adoption of `MITNC-1.1` remain governed by the repository's earlier MIT License. Upstream third-party components retain their original licenses and copyright notices; see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ## Citation
 
